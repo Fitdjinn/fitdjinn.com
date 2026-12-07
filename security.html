@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Security &amp; Privacy — FitDjinn</title>
+  <meta name="description" content="How FitDjinn handles your health data: your own Supabase instance, authentication, row-level security, and an honest account of ongoing security work.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="9" fill="#0f766e"/><path d="M10 26 L16 16 L21 22 L26 11 L30 15" fill="none" stroke="#fef3c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="15" r="2.4" fill="#d97706"/></svg>
+      FitDjinn
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="integrations.html">Integrations</a>
+      <a href="docs.html">Docs</a>
+      <a href="security.html" aria-current="page">Security</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section>
+      <h1>Security &amp; privacy</h1>
+      <p class="lede">Health data is sensitive, and FitDjinn is built around that fact: your data lives in your own Supabase instance, access is controlled per user, and security work is ongoing — not finished, and not hidden.</p>
+    </section>
+
+    <section>
+      <h2>Where your data lives</h2>
+      <p>FitDjinn is self-hosted. Your health records are stored in <strong>your own Supabase instance</strong> (PostgreSQL, with Auth, Edge Functions, Realtime, and Storage) — not on a FitDjinn server. There is no central FitDjinn database holding your readings. If you run the app locally, your data stays on your own infrastructure.</p>
+      <p>Device integrations connect to the services you choose — Dexcom, Libre, Withings, Terra, and the rest — and those services hold whatever data their own terms describe. FitDjinn does not sell or share your data.</p>
+    </section>
+
+    <section>
+      <h2>How access is controlled</h2>
+      <ul>
+        <li><strong>Authentication:</strong> sign in through Supabase Auth. API routes and edge functions check the caller's identity before returning or writing health data.</li>
+        <li><strong>Row-level security:</strong> database policies are designed so each user can only read and write their own rows — your glucose readings, medications, and logs are isolated to your account.</li>
+        <li><strong>Service-role separation:</strong> the service-role key is server-side only and is never shipped to the browser. The key the browser sees is the anonymous key, which is limited by row-level security.</li>
+        <li><strong>Watch access:</strong> the Wear OS companion uses scoped, expiring API tokens rather than your login credentials.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Honest status: security is being actively hardened</h2>
+      <p>An independent security audit of the app found real issues — including authentication gaps in some sync and export paths, overly broad database access, and clinical-safety problems in dose calculations. Fixes for all of the audit's findings have been built and are currently <strong>in review as PR #3</strong> in the app repository. They are not merged yet, and this site will not claim otherwise.</p>
+      <p>What that means in practice:</p>
+      <ul>
+        <li>If you run the app from the current main branch, it does <strong>not</strong> yet contain those fixes.</li>
+        <li>Review the fixes, run the app behind your own access controls, and keep your Supabase credentials — especially the service-role key — secret.</li>
+        <li>Rotate any credential that has ever been shared, committed, or exposed.</li>
+      </ul>
+      <div class="callout">
+        <p><strong>No compliance claims.</strong> FitDjinn makes no claim of HIPAA compliance, certification, or regulatory approval. It is a personal tracking tool built by a small team, and it should be treated as such.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>What you can do</h2>
+      <ul>
+        <li>Use a strong, unique password and keep your Supabase service-role key out of any client-side code or public repository.</li>
+        <li>Enable only the device integrations you use, and revoke connections you no longer need.</li>
+        <li>Keep the app updated once the security fixes in review are merged.</li>
+      </ul>
+      <p>If you find a security problem in FitDjinn, report it through the FitDjinn organisation on GitHub: <a href="https://github.com/Fitdjinn">github.com/Fitdjinn</a>.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <strong>FitDjinn</strong>
+      <p>Your comprehensive personal health dashboard.</p>
+      <p>FitDjinn is a tracking tool. It does not provide medical advice — talk to your clinician about your care.</p>
+    </div>
+    <ul class="footer-nav" aria-label="Footer">
+      <li><a href="features.html">Features</a></li>
+      <li><a href="integrations.html">Integrations</a></li>
+      <li><a href="docs.html">Docs</a></li>
+      <li><a href="security.html">Security</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="https://github.com/Fitdjinn">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
