@@ -37,7 +37,7 @@ export default function Page() {
 
       <details>
         <summary>Is FitDjinn open source? How do I get access?</summary>
-        <p>The app itself is in private development in the FitDjinn organisation on GitHub — it is not public, and there is no public signup, beta program, or waitlist. This website is the public face of the project; the organisation page is at <a href="https://github.com/Fitdjinn">github.com/Fitdjinn</a>.</p>
+        <p>FitDjinn is accessed through the portal at <a href="https://portal.fitdjinn.com">portal.fitdjinn.com</a> — sign in there to open your dashboard. The FitDjinn organisation on GitHub is at <a href="https://github.com/Fitdjinn">github.com/Fitdjinn</a>.</p>
       </details>
 
       <details>
@@ -61,8 +61,8 @@ export default function Page() {
       </details>
 
       <details>
-        <summary>What do I need to run it myself?</summary>
-        <p>Node.js 20+, pnpm 12+, the Supabase CLI, and Docker for local Supabase. The full steps are in the <a href="/docs">getting-started guide</a>.</p>
+        <summary>How do I access FitDjinn?</summary>
+        <p>Through the portal: <a href="https://portal.fitdjinn.com">portal.fitdjinn.com</a>. Sign in there to open your dashboard — there is nothing to install or run yourself.</p>
       </details>
     </section>
   </div>

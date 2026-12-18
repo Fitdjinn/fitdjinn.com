@@ -8,7 +8,7 @@ const NAV = [
   { href: "/", label: "Home" },
   { href: "/features", label: "Features" },
   { href: "/integrations", label: "Integrations" },
-  { href: "/docs", label: "Docs" },
+  { href: "https://portal.fitdjinn.com", label: "Portal" },
   { href: "/security", label: "Security" },
   { href: "/faq", label: "FAQ" },
 ];

@@ -16,9 +16,9 @@ export default function Page() {
         <p className="lede">FitDjinn is a comprehensive personal health dashboard — track diet, exercise, vitals, medications, glucose, A1C, insulin, and supplements, with seamless sync from your devices.</p>
         <div className="cta-row">
           <a className="btn btn-amber" href="/features">See what it does</a>
-          <a className="btn btn-ghost" href="/docs">Get started</a>
+          <a className="btn btn-ghost" href="https://portal.fitdjinn.com">Open the portal</a>
         </div>
-        <p className="hero-note">FitDjinn is in private development. Your data lives in your own Supabase instance — not on our servers.</p>
+        <p className="hero-note">Access FitDjinn through the portal at <a href="https://portal.fitdjinn.com">portal.fitdjinn.com</a>.</p>
       </div>
       <figure className="hero-art">
         <svg viewBox="0 0 420 260" role="img" aria-label="Illustration of a glucose trend line over a day, with a shaded target range">
@@ -114,12 +114,11 @@ export default function Page() {
 
     <section>
       <h2>Get started</h2>
-      <p>FitDjinn is a self-hosted app: a Next.js frontend backed by Supabase. If you can run Node and Docker, you can run FitDjinn locally in a few steps.</p>
+      <p>FitDjinn is available through the portal — sign in there to open your dashboard.</p>
       <div className="cta-row">
-        <a className="btn btn-teal" href="/docs">Read the getting-started guide</a>
+        <a className="btn btn-teal" href="https://portal.fitdjinn.com">Open the FitDjinn portal</a>
         <a className="btn btn-outline" href="https://github.com/Fitdjinn">FitDjinn on GitHub</a>
       </div>
-      <p style={{marginTop: "1rem", fontSize: "0.92rem", color: "var(--muted)"}}>The app itself is in private development; the GitHub link goes to the FitDjinn organisation. There is no public signup yet — see the <a href="/faq">FAQ</a>.</p>
     </section>
   </div>
     </>

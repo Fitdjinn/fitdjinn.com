@@ -20,7 +20,7 @@ export default function SiteFooter() {
             <Link href="/integrations">Integrations</Link>
           </li>
           <li>
-            <Link href="/docs">Docs</Link>
+            <a href="https://portal.fitdjinn.com">Portal</a>
           </li>
           <li>
             <Link href="/security">Security</Link>

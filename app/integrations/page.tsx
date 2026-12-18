@@ -71,7 +71,7 @@ export default function Page() {
           <tr><td><strong>FatSecret</strong></td><td>Food search and nutrition data from FatSecret.</td></tr>
         </tbody>
       </table>
-      <p>Only the sources you configure with credentials are used. See the <a href="/docs#environment-variables">environment variables</a> in the docs for which keys each source needs.</p>
+      <p>Only the sources you connect are used.</p>
     </section>
 
     <section>
@@ -86,8 +86,8 @@ export default function Page() {
 
     <section>
       <h2>Setting up an integration</h2>
-      <p>Integrations are configured with credentials in your environment — see the <a href="/docs">getting-started guide</a>. Device connections are stored in your own Supabase instance, and each connection can be revoked from the devices section of the app.</p>
-      <p><a href="/docs">Read the docs →</a></p>
+      <p>Sign in to the <a href="https://portal.fitdjinn.com">FitDjinn portal</a> to connect your devices and services. Each connection can be revoked from the devices section of the app.</p>
+      <p><a href="https://portal.fitdjinn.com">Open the portal →</a></p>
     </section>
   </div>
     </>

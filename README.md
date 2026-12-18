@@ -1,6 +1,6 @@
 # fitdjinn.com
 
-Public marketing and documentation website for FitDjinn — your comprehensive
+Public marketing website for FitDjinn — your comprehensive
 personal health dashboard. A static Next.js site (App Router, TypeScript,
 Tailwind CSS) whose theme tokens come from the FitDjinn app itself
 (`Fitdjinn/fitdjinn_main`, `apps/web/src/app/globals.css` and
@@ -14,7 +14,6 @@ stays self-contained with no external font fetch.
 - `/` — home: hero, what FitDjinn tracks, feature highlights, integrations strip, security note
 - `/features` — full feature tour (vitals, glucose/CGM, insulin, medications, diet, exercise, sleep, labs, clinical tools, FHIR export)
 - `/integrations` — every integration, grouped by category
-- `/docs` — getting started: prerequisites, install, environment variables, project structure
 - `/security` — honest security and privacy page
 - `/faq` — frequently asked questions
 

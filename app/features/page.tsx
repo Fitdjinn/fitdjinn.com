@@ -120,7 +120,7 @@ export default function Page() {
     <section>
       <h2>What about mobile?</h2>
       <p>The web app is the main FitDjinn experience, and a Wear OS companion puts glucose on your wrist. A Flutter mobile app is also in development alongside it.</p>
-      <p><a href="/integrations">See integrations →</a> &nbsp;·&nbsp; <a href="/docs">Get started →</a></p>
+      <p><a href="/integrations">See integrations →</a> &nbsp;·&nbsp; <a href="https://portal.fitdjinn.com">Open the portal →</a></p>
     </section>
   </div>
     </>
