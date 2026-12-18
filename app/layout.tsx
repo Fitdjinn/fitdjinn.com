@@ -13,11 +13,14 @@ export const metadata: Metadata = {
   keywords: ["health tracking", "glucose", "diabetes", "fitness", "nutrition", "blood pressure"],
   authors: [{ name: "FitDjinn Team" }],
   creator: "FitDjinn",
-  metadataBase: new URL("https://fitdjinn.github.io/fitdjinn.com"),
+  metadataBase: new URL("https://fitdjinn.com"),
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://fitdjinn.github.io/fitdjinn.com",
+    url: "https://fitdjinn.com",
     title: "FitDjinn",
     description: "Your comprehensive personal health dashboard",
     siteName: "FitDjinn",
