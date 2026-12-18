@@ -26,22 +26,17 @@ npm run dev      # http://localhost:3000
 npm run build    # static export into out/
 ```
 
-`NEXT_PUBLIC_BASE_PATH` is empty for local dev. The deploy workflow sets it
-to `/fitdjinn.com`, because GitHub Pages serves this repo at
-`https://fitdjinn.github.io/fitdjinn.com/` until a custom domain exists.
+`NEXT_PUBLIC_BASE_PATH` is empty for local dev and for production: the
+custom domain `fitdjinn.com` serves the site at `/`, so no base-path prefix
+is needed. (It would only be set to `/fitdjinn.com` if the site were served
+from `https://fitdjinn.github.io/fitdjinn.com/` without a custom domain.)
 
 ## Publishing
 
-GitHub Pages is configured as **GitHub Actions** source (Settings → Pages).
-On every push to `main`, `.github/workflows/deploy.yml` runs `npm ci`, builds
-with `NEXT_PUBLIC_BASE_PATH=/fitdjinn.com`, and deploys `out/` to Pages.
-
-> Note: the workflow file cannot be pushed through the GitHub API — the Muse
-> GitHub App lacks the `workflows` permission, so a tree touching
-> `.github/workflows/` is rejected with 403. Add `.github/workflows/deploy.yml`
-> via the GitHub web UI, and switch the repo's Pages source from "Deploy from
-> a branch" to "GitHub Actions" in Settings → Pages. The previous static HTML
-> version of the site (commit `679a5748`) is replaced by this build.
+GitHub Pages is configured as **GitHub Actions** source (Settings → Pages)
+with custom domain `fitdjinn.com`. On every push to `main`,
+`.github/workflows/deploy.yml` runs `npm ci`, builds the static export, and
+deploys `out/` to Pages.
 
 ## Content rules
 

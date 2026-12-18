@@ -8,9 +8,9 @@ const nextConfig: NextConfig = {
   // With it, each route exports as features/index.html, so the clean URL
   // works. (Same pattern as the McQuilter/recipes static sites.)
   trailingSlash: true,
-  // GitHub Pages serves the repo at /fitdjinn.com/ until a custom domain
-  // exists; the deploy workflow sets NEXT_PUBLIC_BASE_PATH=/fitdjinn.com.
-  // Leave unset for local dev (served at /).
+  // The custom domain fitdjinn.com serves the site at /, so this stays
+  // unset in production and local dev. It would only be /fitdjinn.com if
+  // served from fitdjinn.github.io/fitdjinn.com/ without a custom domain.
   basePath: process.env.NEXT_PUBLIC_BASE_PATH || "",
 };
 
