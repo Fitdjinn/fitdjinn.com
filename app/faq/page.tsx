@@ -32,7 +32,7 @@ export default function Page() {
 
       <details>
         <summary>Where is my data stored?</summary>
-        <p>In your own Supabase instance. FitDjinn is self-hosted: there is no central FitDjinn server holding your health records. Access is controlled by Supabase Auth and row-level security, so each user can only see their own data. Read more on the <a href="/security">security page</a>.</p>
+        <p>On our server. FitDjinn is hosted by us at our data center as a central service, accessed through the <a href="https://portal.fitdjinn.com">portal</a> — there is nothing to install or run yourself. Access is controlled per user with authentication and row-level security, so each user can only see their own data. Read more on the <a href="/security">security page</a>.</p>
       </details>
 
       <details>
@@ -42,7 +42,7 @@ export default function Page() {
 
       <details>
         <summary>Does it cost anything?</summary>
-        <p>There is no pricing to announce. FitDjinn is in private development and is not offered as a paid service.</p>
+        <p>There is no pricing to announce.</p>
       </details>
 
       <details>
@@ -57,7 +57,7 @@ export default function Page() {
 
       <details>
         <summary>Is FitDjinn secure?</summary>
-        <p>Security is being actively worked on. An independent audit found real issues, and fixes for all of them are currently in review (PR #3 in the app repository) — not yet merged. The <a href="/security">security page</a> gives the honest current status, including what to do if you run the app today.</p>
+        <p>Security is being actively worked on. An independent audit found real issues, and fixes for all of them are currently in review (PR #3 in the app repository) — not yet merged. The <a href="/security">security page</a> gives the honest current status.</p>
       </details>
 
       <details>

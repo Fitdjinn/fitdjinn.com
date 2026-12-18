@@ -109,7 +109,7 @@ export default function Page() {
 
     <section>
       <h2>Security is part of the product</h2>
-      <p>Your health data is stored in your own Supabase instance, protected by authentication and row-level security. Security work is ongoing and in the open — see the <a href="/security">security page</a> for an honest account of where things stand, including fixes currently in review.</p>
+      <p>You access FitDjinn through the <a href="https://portal.fitdjinn.com">portal</a>, where your health data is protected by authentication and row-level security. Security work is ongoing and in the open — see the <a href="/security">security page</a> for an honest account of where things stand, including fixes currently in review.</p>
     </section>
 
     <section>

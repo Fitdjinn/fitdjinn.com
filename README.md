@@ -41,7 +41,6 @@ deploys `out/` to Pages.
 
 All claims on the site come from the FitDjinn app README
 (`Fitdjinn/fitdjinn_main`) and the app's own code. The site deliberately
-makes no pricing, testimonial, user-count, or compliance claims. The app
-itself is in private development — the site links to the GitHub organisation
-(https://github.com/Fitdjinn) and says so plainly, rather than promising
-public source access or a signup.
+makes no pricing, testimonial, user-count, or compliance claims. FitDjinn
+is accessed through the portal at https://portal.fitdjinn.com — the site
+points people there rather than documenting how to run the app.
